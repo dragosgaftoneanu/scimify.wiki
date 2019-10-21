@@ -1,5 +1,30 @@
 **Definition:** /resources/core/database.php
 
+# Table of contents
+  * [__construct()](##__construct)
+  * [createResource($scimType, $type)](#createresourcescimtype-type)
+  * [deleteResource($resourceID)](#deleteresourceresourceid)
+  * [listResources($scimType, $type, $options, $countAll=false)](#listresourcesscimtype-type-options-countallfalse)
+  * [addResourceAttribute($resourceID, $attribute, $value)](#addresourceattributeresourceid-attribute-value)
+  * [getResourceAttributes($resourceID)](#getresourceattributesresourceid)
+  * [deleteResourceAttributes($resourceID)](#deleteresourceattributeresourceid-attribute)
+  * [addResourceSchema($resourceID, $value)](#addresourceschemaresourceid-value)
+  * [getResourceSchemas($resourceID)](#getresourceschemasresourceid)
+  * [deleteResourceSchema($resourceID, $schema)](#deleteresourceschemaresourceid-schema)
+  * [deleteResourceSchemas($resourceID)](#deleteresourceschemasresourceid)
+  * [userExists($userNameOrID)](#userexistsusernameorid)
+  * [getUserID($username)](#getuseridusername)
+  * [groupExists($groupNameOrID)](#groupexistsgroupnameorid)
+  * [getGroupID($group)](#getgroupidgroup)
+  * [addGroupMember($groupID, $userID)](#addgroupmembergroupid-userid)
+  * [getGroupMembers($groupID)](#getgroupmembersgroupid)
+  * [getGroupMemberships($userID)](#getgroupmembershipsuserid)
+  * [deleteGroupMembership($groupID, $userID)](#deletegroupmembershipgroupid-userid)
+  * [deleteAllGroupMembership($groupID)](#deleteallgroupmembershipgroupid)
+  * [updateTimestamp($resourceID)](#updatetimestampresourceid)
+  * [getMetadata($resourceID)](#getmetadataresourceid)
+  * [gen_uuid()](#gen_uuid)
+
 # Methods
 ## __construct()
 **Description:** This method initiates $conn object which is used by the class for database operations.
@@ -86,7 +111,7 @@
 
 **Returns:** `null`
 
-## addResourceSchema($resourceID, $value, $patch=false)
+## addResourceSchema($resourceID, $value)
 **Description:** This method add a schema for a resource.
 
 **Parameters:**
