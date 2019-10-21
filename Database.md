@@ -151,39 +151,51 @@
 
 **Returns:** `null`
 
-## userExists($userNameOrID)
+## userExists($userNameOrID, $scimType)
 **Description:** This method checks if a user exists in the database based on the user's username or UUID.
 
 **Parameters:**
 * $userNameOrID
    * user's username (eg. `"test@home.local"`) or UUID (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+* $scimType
+   * what is the SCIM version of the resource
+   * possible values: `"1.1"` (for SCIM 1.1) or `"2.0"` (for SCIM 2.0)
 
 **Returns:** `bool`
 
-## getUserID($username)
+## getUserID($username, $scimType)
 **Description:** This method returns the user's UUID based on his username.
 
 **Parameters:**
 * $username
    * user's username (eg. `"test@home.local"`)
+* $scimType
+   * what is the SCIM version of the resource
+   * possible values: `"1.1"` (for SCIM 1.1) or `"2.0"` (for SCIM 2.0)
 
 **Returns:** `string`
 
-## groupExists($groupNameOrID)
+## groupExists($groupNameOrID, $scimType)
 **Description:** This method checks if a group exists based on it's display name or UUID.
 
 **Parameters:**
 * $groupNameOrID
    * group's display name (eg. `"Everyone"`) or UUID (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+* $scimType
+   * what is the SCIM version of the resource
+   * possible values: `"1.1"` (for SCIM 1.1) or `"2.0"` (for SCIM 2.0)
 
 **Returns:** `bool`
 
-## getGroupID($group)
+## getGroupID($group, $scimType)
 **Description:** This method returns the group's UUID based on it's display name.
 
 **Parameters:**
 * $group
    * group's display name (eg. `"Everyone"`)
+* $scimType
+   * what is the SCIM version of the resource
+   * possible values: `"1.1"` (for SCIM 1.1) or `"2.0"` (for SCIM 2.0)
 
 **Returns:** `string`
 
