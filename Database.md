@@ -43,3 +43,123 @@
    * if this parameter is passed with true, instead of returning an array of resources, the function will return the total result of resources as integer, useful when returning the totalResults
 
 **Returns:** `array` if $countAll is false, otherwise `integer`
+
+## addResourceAttribute($resourceID, $attribute, $value)
+**Description:** This method add an attribute for a resource.
+
+**Parameters:**
+* $resourceID
+   * the UUID of the resource (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+* $attribute
+   * the name of the attribute (eg. `"displayName"`)
+* $value
+   * the value of the attribute (eg. `"Test User"`)
+
+**Returns:** `null`
+
+## getResourceAttributes($resourceID)
+**Description:** This method retrieves all the attributes for a resource.
+
+**Parameters:**
+* $resourceID
+   * the UUID of the resource (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+
+**Returns:** `array`
+
+## deleteResourceAttribute($resourceID, $attribute)
+**Description:** This method deletes a specific attribute for a specific resource.
+
+**Parameters:**
+* $resourceID
+   * the UUID of the resource (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+* $attribute
+   * the name of the attribute (eg. `"displayName"`)
+
+**Returns:** `null`
+
+## deleteResourceAttributes($resourceID)
+**Description:** This method deletes all attributes for a specific resource.
+
+**Parameters:**
+* $resourceID
+   * the UUID of the resource (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+
+**Returns:** `null`
+
+## addResourceSchema($resourceID, $value, $patch=false)
+**Description:** This method add a schema for a resource.
+
+**Parameters:**
+* $resourceID
+   * the UUID of the resource (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+* $value
+   * the value of the schema (eg. `"urn:scim:schemas:custom:schema"`)
+
+**Returns:** `null`
+
+## getResourceSchemas($resourceID)
+**Description:** This method retrieves all the schemas for a resource.
+
+**Parameters:**
+* $resourceID
+   * the UUID of the resource (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+
+**Returns:** `array`
+
+## deleteResourceSchema($resourceID, $schema)
+**Description:** This method deletes a specific schema for a specific resource.
+
+**Parameters:**
+* $resourceID
+   * the UUID of the resource (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+* $schema
+   * the value of the schema (eg. `"urn:scim:schemas:custom:schema"`)
+
+**Returns:** `null`
+
+## deleteResourceSchemas($resourceID)
+**Description:** This method deletes all schemas for a specific resource.
+
+**Parameters:**
+* $resourceID
+   * the UUID of the resource (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+
+**Returns:** `null`
+
+## userExists($userNameOrID)
+**Description:** This method checks if a user exists in the database based on the user's username or UUID.
+
+**Parameters:**
+* $userNameOrID
+   * user's username (eg. `"test@home.local"` or UUID `"69abb139-ded6-4703-bda7-62e82210a048"`)
+
+**Returns:** `bool`
+
+## getUserID($username)
+**Description:** This method returns the user's UUID based on his username.
+
+**Parameters:**
+* $username
+   * user's username (eg. `"test@home.local"`)
+
+**Returns:** `string`
+
+## groupExists($groupNameOrID)
+
+## getGroupID($group)
+
+## addGroupMember($groupID, $userID)
+
+## getGroupMembers($groupID)
+
+## getGroupMemberships($userID)
+
+## deleteGroupMembership($groupID, $userID)
+
+## deleteAllGroupMembership($groupID)
+
+## updateTimestamp($ID)
+
+## getMetadata($ID)
+
+## gen_uuid()
