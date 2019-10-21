@@ -131,7 +131,7 @@
 
 **Parameters:**
 * $userNameOrID
-   * user's username (eg. `"test@home.local"` or UUID `"69abb139-ded6-4703-bda7-62e82210a048"`)
+   * user's username (eg. `"test@home.local"`) or UUID (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
 
 **Returns:** `bool`
 
@@ -145,21 +145,91 @@
 **Returns:** `string`
 
 ## groupExists($groupNameOrID)
+**Description:** This method checks if a group exists based on it's display name or UUID.
+
+**Parameters:**
+* $groupNameOrID
+   * group's display name (eg. `"Everyone"`) or UUID (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+
+**Returns:** `bool`
 
 ## getGroupID($group)
+**Description:** This method returns the group's UUID based on it's display name.
+
+**Parameters:**
+* $group
+   * group's display name (eg. `"Everyone"`)
+
+**Returns:** `string`
 
 ## addGroupMember($groupID, $userID)
+**Description:** This method adds a user to a group if he does not already exist in it.
+
+**Parameters:**
+* $groupID
+   * group's UUID (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+* $userID
+   * user's UUID (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+
+**Returns:** `null`
 
 ## getGroupMembers($groupID)
+**Description:** This method returns the UUID of all users that are part of a group.
+
+**Parameters:**
+* $groupID
+   * group's UUID (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+
+**Returns:** `array`
 
 ## getGroupMemberships($userID)
+**Description:** This method returns the UUID of all groups in which a user is member.
+
+**Parameters:**
+* $userID
+   * user's UUID (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+
+**Returns:** `array`
 
 ## deleteGroupMembership($groupID, $userID)
+**Description:** This method removes a user from a group.
+
+**Parameters:**
+* $groupID
+   * group's UUID (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+* $userID
+   * user's UUID (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+
+**Returns:** `null`
 
 ## deleteAllGroupMembership($groupID)
+**Description:** This method removes all users from a group.
 
-## updateTimestamp($ID)
+**Parameters:**
+* $groupID
+   * group's UUID (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
 
-## getMetadata($ID)
+**Returns:** `null`
+
+## updateTimestamp($resourceID)
+**Description:** This method updates the timestamp of a resource.
+
+**Parameters:**
+* $resourceID
+   * UUID of the resource (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+
+**Returns:** `null`
+
+## getMetadata($resourceID)
+**Description:** This method returns the `created` and `lastUpdated` timestamps for a resource.
+
+**Parameters:**
+* $resourceID
+   * UUID of the resource (eg. `"69abb139-ded6-4703-bda7-62e82210a048"`)
+
+**Returns:** `array`
 
 ## gen_uuid()
+**Description:** This method generates and returns a random UUID.
+
+**Returns:** `string`
