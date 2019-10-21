@@ -1,1 +1,3 @@
-Welcome to the scimify wiki!
+Welcome to Scimify wiki!
+
+# Table of contents
