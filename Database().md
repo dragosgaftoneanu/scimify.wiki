@@ -4,6 +4,8 @@
 ### __construct()
 **Description:** This method initiates $conn object which is used by the class for database operations.
 
+***
+
 ### createResource($scimType, $type)
 **Description:** This method creates a new entry for the resource inside the `resources` table and returns the universally unique identifier (UUID) of the resource.
 
@@ -17,6 +19,8 @@
 
 **Returns:** string
 
+***
+
 ### deleteResource($resourceID)
 **Description:** This method receives the UUID of the resource and then deletes all entries related to it from the database.
 
@@ -25,3 +29,5 @@
    * the UUID of the resource
 
 **Returns:* null
+
+***
