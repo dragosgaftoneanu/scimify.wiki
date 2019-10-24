@@ -3,7 +3,20 @@
 * /resources/versions/2.0.php
 
 # Table of contents
-  * [__construct()](##__construct)
+  * [__construct()](#--construct--)
+  * [createUser($requestBody)](#createuser--requestbody-)
+  * [getUser($userID, $isIncluded='')](#getuser--userid---isincluded----)
+  * [listUsers($options)](#listusers--options-)
+  * [putUser($requestBody, $userID)](#putuser--requestbody---userid-)
+  * [patchUser($requestBody, $userID)](#patchuser--requestbody---userid-)
+  * [parseUserPayload($payload, $userCheck=false)](#parseuserpayload--payload---usercheck-false-)
+  * [createGroup($requestBody)](#creategroup--requestbody-)
+  * [getGroup($groupID, $isIncluded='')](#getgroup--groupid---isincluded----)
+  * [listGroups($options)](#listgroups--options-)
+  * [patchGroup($requestBody, $groupID)](#patchgroup--requestbody---groupid-)
+  * [putGroup($requestBody, $groupID)](#putgroup--requestbody---groupid-)
+  * [parseGroupPayload($payload, $groupCheck=false)](#parsegrouppayload--payload---groupcheck-false-)
+  * [showServiceProviderConfig()](#showserviceproviderconfig--)
 
 # Methods
 ## __construct()
