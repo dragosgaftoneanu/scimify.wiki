@@ -1,8 +1,8 @@
 # Local configuration
-* Download scimify from GitHub and upload it in the public directory of your local web server (the path to the web server should look like `/var/www/public_html/scimify`)
+* Download scimify from GitHub and upload it in the public directory of your local web server (the path to the scimify should look in the end like `/var/www/public_html/scimify`)
 * Create a MySQL database and add the configuration details (database username, database password, database host and database name) under `{path_to_scimify}/resources/config.php` in the constant definitions 
 * Start ngrok from command line (eg. `ngrok http 80`) and copy the https link under `Forwarding link` sections
-* Append to this URL the path to scimify and then `/scim/v2` (for example `https://abcdef.ngrok.io/scimify/scim/v2`); this will be the URL that we will need to add in Okta for base URL
+* Append to this URL the path to scimify and then `/scim/v2` (for example `https://abcdef.ngrok.io/scimify/scim/v2`); this will be the value for Base URL in Okta
 
 # Configuration in Okta
 * In your Okta preview tenant, navigate to Admin and hover over `Developer Console` on top left corner and select `Classic UI`
