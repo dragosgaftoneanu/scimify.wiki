@@ -19,4 +19,4 @@
 # Resetting the environment
 * If you would like to reset scimify to test new values, simply drop the tables scimify creates by running the following MySQL command
 
-`DROP TABLE `memberships`, `resources`, `resource_attributes`, `resource_schemas`;`
+`DROP TABLE %60memberships%60, %60resources%60, %60resource_attributes%60, %60resource_schemas%60;`
