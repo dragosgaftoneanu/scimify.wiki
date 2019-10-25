@@ -17,6 +17,4 @@
 * When a provisioning event occurs from Okta to scimify, you will be able to see it in ngrok by navigating in the browser to ngrok's web interface available at `http://127.0.0.1:4040`
 
 # Resetting the environment
-* If you would like to reset scimify to test new values, simply drop the tables scimify creates by running the following MySQL command
-
-> DROP TABLE `memberships`, `resources`, `resource_attributes`, `resource_schemas`;
+* If you would like to reset scimify to test new values, simply drop the tables scimify creates (`memberships`, `resources`, `resource_attributes` and `resource_schemas`) and, at the first request, they will be automatically recreated
