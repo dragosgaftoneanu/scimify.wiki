@@ -17,6 +17,7 @@
   * [putGroup($requestBody, $groupID)](#putgrouprequestbody-groupid)
   * [parseGroupPayload($payload, $groupCheck=false)](#parsegrouppayloadpayload-groupcheckfalse)
   * [showServiceProviderConfig()](#showserviceproviderconfig)
+  * [throwError($statusCode, $description)](#throwerrorstatuscode-description)
 
 # Methods
 ## __construct()
