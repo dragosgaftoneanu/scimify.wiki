@@ -124,3 +124,12 @@
 
 ## showServiceProviderConfig()
 **Description:** This method returns the SCIM server details for /ServiceProviderConfig endpoint.
+
+## throwError($statusCode, $description)
+**Description:** This method returns an error based on the status code and description.
+
+**Parameters:**
+* $statusCode
+   * the status code that will be returned in the header and body
+* $description
+   * the message that will be returned when the error occurred
