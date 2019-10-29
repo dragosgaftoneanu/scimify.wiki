@@ -9,3 +9,7 @@ You need an Okta preview account in order to be able to see the SCIM templates. 
 **Q: Does scimify work with OPP agent as SCIM connector?**
 
 No. scimify is not compatible with OPP agent due to several checks that are done on the requests in order to have them compatible with the SCIM standards defined [here](http://www.simplecloud.info/#Specification).
+
+**Q: Why do I receive `Error: Advanced SCIM Server could not connect to the provided database.`?**
+
+This error occurs because the connection to the database has not been established properly. Please check the configuration file available under /resources/config.php and set the correct credentials in order to connect to the database.
